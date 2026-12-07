@@ -1,5 +1,5 @@
 import type { MigrationInspection, VersionedPayload } from "../types/index.js";
-import { MigrationRegistry } from "./migration-registry.js";
+import type { MigrationRegistry } from "./migration-registry.js";
 import { UnsupportedVersionError } from "../errors/migration-error.js";
 import { assertPositiveVersion } from "./version-resolver.js";
 

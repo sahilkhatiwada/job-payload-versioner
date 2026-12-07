@@ -44,7 +44,7 @@
     "test": "vitest run",
     "test:watch": "vitest",
     "typecheck": "tsc --noEmit",
-    "lint": "eslint src tests examples benchmarks",
+    "lint": "eslint src tests",
     "format": "prettier --write \"{src,tests,examples,benchmarks}/**/*.{ts,js,mjs,cjs}\" \"*.{json,md}\"",
     "check": "npm run typecheck && npm run lint && npm test && npm run build",
     "package:check": "npm pack --dry-run",

@@ -1,4 +1,4 @@
-import type { JsonValue, MigrationInspection, VersionedPayload } from "../types/index.js";
+import type { JsonValue, VersionedPayload } from "../types/index.js";
 import { InvalidPayloadError } from "../errors/migration-error.js";
 import { assertPositiveVersion } from "../core/version-resolver.js";
 
