@@ -1,4 +1,4 @@
-import type { JsonValue, VersionedPayload } from "../types/index.js";
+import type { VersionedPayload } from "../types/index.js";
 import { SerializationError } from "../errors/serialization-error.js";
 import { assertJsonValue } from "../validation/payload-validator.js";
 import { assertPositiveVersion } from "../core/version-resolver.js";

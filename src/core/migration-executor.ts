@@ -1,5 +1,5 @@
 import type { JsonValue, MigrationHistory, MigrationResult, VersionedPayload } from "../types/index.js";
-import { MigrationRegistry } from "./migration-registry.js";
+import type { MigrationRegistry } from "./migration-registry.js";
 import {
   MigrationExecutionError,
   MigrationValidationError,
